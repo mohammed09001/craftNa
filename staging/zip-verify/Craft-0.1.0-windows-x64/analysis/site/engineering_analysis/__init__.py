@@ -1,1 +1,0 @@
-"""Engineering analysis infrastructure package."""
