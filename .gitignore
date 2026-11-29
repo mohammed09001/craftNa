@@ -1,0 +1,13 @@
+
+/build/
+/caches/
+/deps/
+/deps-ci-repro/
+/temp/
+/logs/
+
+/shots/state/cache/
+/tools/node-v22.23.5-win-x64/
+
+/shots/state/cache/
+/tools/node-v22.23.5-win-x64/

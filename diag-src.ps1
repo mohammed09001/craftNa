@@ -1,0 +1,8 @@
+$p = 'D:\CraftNative\worktrees\native-desktop-migration\native\app\AppController.cpp'
+$raw = [IO.File]::ReadAllText($p); $crlf = $raw.Contains("`r`n"); $t = $raw.Replace("`r`n", "`n")
+$a = "  SegmentationSourceResult read = readSegmentationSource(preliminary, committed);"
+if (-not $t.Contains($a)) { throw 'anchor' }
+$d = "  if (committed && preliminary) qInfo() << `"DIAGSRC committed block`" << committed->definition.referenceMoldBlockBounds.min.x << committed->definition.referenceMoldBlockBounds.min.y << committed->definition.referenceMoldBlockBounds.min.z << committed->definition.referenceMoldBlockBounds.max.x << committed->definition.referenceMoldBlockBounds.max.y << committed->definition.referenceMoldBlockBounds.max.z << `"k1`" << committed->definition.selectionBoxBounds.min.x << committed->definition.selectionBoxBounds.min.z << committed->definition.selectionBoxBounds.max.z << `"auto block`" << preliminary->definition.referenceMoldBlockBounds.min.x << preliminary->definition.referenceMoldBlockBounds.min.y << preliminary->definition.referenceMoldBlockBounds.min.z << preliminary->definition.referenceMoldBlockBounds.max.x << preliminary->definition.referenceMoldBlockBounds.max.y << preliminary->definition.referenceMoldBlockBounds.max.z << `"k1`" << preliminary->definition.selectionBoxBounds.min.x << preliminary->definition.selectionBoxBounds.min.z << preliminary->definition.selectionBoxBounds.max.z << `"regions`" << committed->facts.sprues.size() << committed->facts.generatedFeatures.size() << committed->current;`n"
+$t = $t.Replace($a, $d + $a)
+if ($crlf) { $t = $t.Replace("`n", "`r`n") }
+[IO.File]::WriteAllText($p, $t)

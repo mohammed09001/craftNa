@@ -1,0 +1,38 @@
+// A bracket planned for a 150 x 300 x 300 mm printer (two sections along X), with a camera set up, ready for an extension on Y or Z.
+std::unique_ptr<AppController> bracketPlannedForSegmentation() {
+  auto app = makeApp();
+  app->importStlFile(bracket());
+  if (!waitFor([&] { return app->modelPhase() == "ready"; })) return nullptr;
+  app->camera()->setViewportSize(800, 600);
+  app->setPrinterVolume(150, 300, 300);
+  app->planSegmentation();
+  if (app->segmentation().value("phase").toString() != "planned") return nullptr;
+  return app;
+}
+
+// The row of a slab by its face name, the slab's centre, and the extension coordinate the plan holds for an axis.
+int slabRow(AppController& app, const QString& face) {
+  for (int r = 0; r < app.cutPlaneSlabs()->rowCount(); ++r)
+    if (app.cutPlaneSlabs()->data(app.cutPlaneSlabs()->index(r), CutPlaneModel::FaceRole).toString() == face) return r;
+  return -1;
+}
+QVector3D slabCentre(AppController& app, const QString& face) {
+  return app.cutPlaneSlabs()->data(app.cutPlaneSlabs()->index(slabRow(app, face)), CutPlaneModel::CenterRole).value<QVector3D>();
+}
+double extensionCoordinate(AppController& app, const QString& axis) {
+  for (const QVariant& e : app.segmentation().value("extensions").toList())
+    if (e.toMap().value("axis").toString() == axis) return e.toMap().value("coordinateMm").toDouble();
+  return std::nan("");
+}
+// A pixel on the named plane (the nearest plane wins, so look for one where the hover is that plane).
+QPoint pixelOnPlane(AppController& app, const QString& face) {
+  for (int y = 80; y < 520; y += 3)
+    for (int x = 100; x < 700; x += 3)
+      if (app.cutPlaneHoverAt(x, y, 800, 600) && app.cutPlanes().value("planeHoverFace").toString() == face) {
+        app.cutPlaneLeave();
+        return QPoint(x, y);
+      }
+  app.cutPlaneLeave();
+  return QPoint(-1, -1);
+}
+

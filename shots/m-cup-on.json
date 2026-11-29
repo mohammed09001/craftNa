@@ -1,0 +1,197 @@
+{
+    "analysisError": "",
+    "analysisKernels": "D:/CraftNative/build/windows-release/craft_analysis_kernels.dll",
+    "analysisPhase": "idle",
+    "analysisPython": "D:\\CraftNative\\python\\venv\\Scripts\\python.exe",
+    "analysisRuntimeSource": "CRAFT_PYTHON environment override",
+    "analysisStatus": null,
+    "analysisWorkerInfo": {
+    },
+    "analysisWorkerScript": "D:/CraftNative/worktrees/native-desktop-migration/native/engines/analysis-bridge/worker/craft_analysis_worker.py",
+    "applicationDir": "D:/CraftNative/build/windows-release",
+    "applicationVersion": "0.1.0",
+    "cutPlanes": {
+        "cursor": "",
+        "dragFace": "",
+        "dragging": false,
+        "eraserActive": false,
+        "eraserAvailable": false,
+        "hoveredFace": "",
+        "planeCount": 0,
+        "planeHoverFace": "",
+        "visible": false
+    },
+    "engineeringReportsSummary": {
+        "canRun": true,
+        "error": "",
+        "phase": "idle",
+        "registry": [
+            {
+                "description": "Identifies the intended mold opening direction. Algorithm is not implemented in this stage.",
+                "displayName": "Pull Direction",
+                "id": "pull-direction",
+                "supportLabel": "Coming Soon",
+                "supportStatus": "coming-soon"
+            },
+            {
+                "description": "Evaluates draft readiness. Algorithm is not implemented in this stage.",
+                "displayName": "Draft Analysis",
+                "id": "draft-analysis",
+                "supportLabel": "Coming Soon",
+                "supportStatus": "coming-soon"
+            },
+            {
+                "description": "Detects potential undercut regions. Algorithm is not implemented in this stage.",
+                "displayName": "Undercut Analysis",
+                "id": "undercut-analysis",
+                "supportLabel": "Coming Soon",
+                "supportStatus": "coming-soon"
+            },
+            {
+                "description": "Prepares future parting line and parting surface analysis. Algorithm is not implemented in this stage.",
+                "displayName": "Parting Analysis",
+                "id": "parting-analysis",
+                "supportLabel": "Coming Soon",
+                "supportStatus": "coming-soon"
+            },
+            {
+                "description": "Prepares future wall thickness analysis. Algorithm is not implemented in this stage.",
+                "displayName": "Thickness Analysis",
+                "id": "thickness-analysis",
+                "supportLabel": "Coming Soon",
+                "supportStatus": "coming-soon"
+            }
+        ],
+        "stage": ""
+    },
+    "frameHeight": 800,
+    "frameNonBackgroundSamples": 13188,
+    "frameWidth": 1280,
+    "masterMold": {
+        "banner": "",
+        "bannerIsError": false,
+        "canExport": false,
+        "canGenerate": true,
+        "exportablePieceCount": 0,
+        "exporting": false,
+        "generating": false,
+        "generationVersion": 1,
+        "incomplete": false,
+        "incompleteNote": "",
+        "lastExport": {
+        },
+        "progressLabel": "",
+        "sets": [
+        ],
+        "showPieces": false,
+        "status": "unavailable",
+        "summaryLines": [
+        ],
+        "uiKind": "idle",
+        "windingDown": false,
+        "workingMoldPieceCount": 0
+    },
+    "model": {
+        "encoding": "Binary",
+        "fileName": "cup_s.stl",
+        "fileSizeBytes": 132084,
+        "geometryVersion": "part_mesh:cb797b98",
+        "groundedBounds": {
+            "max": {
+                "x": 30,
+                "y": 30,
+                "z": 60
+            },
+            "min": {
+                "x": -30,
+                "y": -30,
+                "z": 0
+            },
+            "size": {
+                "x": 60,
+                "y": 60,
+                "z": 60
+            }
+        },
+        "loadMs": 0,
+        "sourceBounds": {
+            "max": {
+                "x": 30,
+                "y": 30,
+                "z": 60
+            },
+            "min": {
+                "x": -30,
+                "y": -30,
+                "z": 0
+            },
+            "size": {
+                "x": 60,
+                "y": 60,
+                "z": 60
+            }
+        },
+        "triangleCount": 2640,
+        "units": "millimeters (assumed; STL carries no unit information)"
+    },
+    "modelPhase": "ready",
+    "mold": {
+    },
+    "moldError": "",
+    "moldPhase": "ready",
+    "project": {
+        "dirty": true,
+        "hasModel": true,
+        "hasPath": false,
+        "lastAutosaveAt": "",
+        "lastSavedAt": "",
+        "loading": false,
+        "name": "cup_s",
+        "opening": false,
+        "path": "",
+        "progress": 0.9,
+        "projectId": "c1b48bd2-79c1-4515-b755-9019ad9c3ed1",
+        "recoveredFrom": "",
+        "saving": false,
+        "stage": "preparing",
+        "title": "cup_s *"
+    },
+    "reportsPhase": "idle",
+    "sceneItems": 1,
+    "segmentation": {
+        "adopted": false,
+        "message": "",
+        "phase": "idle",
+        "previewKeyTriangles": 0,
+        "previewReason": "",
+        "previewState": "none"
+    },
+    "selection": {
+    },
+    "selectionBox": {
+        "cutSelectionActive": false,
+        "hoverFace": "",
+        "partSelected": false,
+        "selectedFaces": [
+        ],
+        "visible": false
+    },
+    "sprueCandidate": {
+    },
+    "sprueGizmo": {
+        "active": false,
+        "cancellable": false,
+        "cursor": "funnel",
+        "dragging": false,
+        "editError": "",
+        "editing": false,
+        "labelText": "",
+        "labelVisible": false,
+        "labelWarns": false,
+        "state": "idle"
+    },
+    "sprueGlass": false,
+    "sprues": [
+    ],
+    "status": "Loaded cup_s.stl: 2640 triangles, 60.00 × 60.00 × 60.00 mm"
+}

@@ -1,0 +1,415 @@
+{
+    "cycled": true,
+    "focusable": [
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Open STL…",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Open &project…",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Save project",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Select",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Measure",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Eraser",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Fit view",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Reset view",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Generate mold",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 'masterMoldButton' Master",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 'collapseAll' Collapse all",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 'expandAll' Expand all",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Model'",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Orientation'",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Segmentation'",
+            "reached": true
+        },
+        {
+            "item": "QQuickTextInput '' 150",
+            "reached": true
+        },
+        {
+            "item": "QQuickTextInput '' 300",
+            "reached": true
+        },
+        {
+            "item": "QQuickTextInput '' 300",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Plan segmentation",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Master Mold'",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Generate Master Mold",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Show all",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Isolate",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41_QML_54 'masterPiece:wm-piece-1:piece-1' Working Mold 1 Master Case",
+            "reached": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Isolate",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41_QML_54 'masterPiece:wm-piece-2:piece-1' Working Mold 2 Master Case",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Export Master tooling…",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Reset Master Mold",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Mold'",
+            "reached": true
+        },
+        {
+            "item": "QQuickTextInput '' 10",
+            "reached": true
+        },
+        {
+            "item": "Slider_QMLTYPE_45 ''",
+            "reached": true
+        },
+        {
+            "item": "Slider_QMLTYPE_45 ''",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:front' front (y)",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:back' back (y)",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:left' left (x)",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:right' right (x)",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:top' top (z)",
+            "reached": true
+        },
+        {
+            "item": "Slider_QMLTYPE_45 'cutFaceSlider:top'",
+            "reached": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:bottom' bottom (z)",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Generate mold",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Import analysis (Python)'",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Run analysis",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Engineering reports'",
+            "reached": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Analyze part (Python)",
+            "reached": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Selection'",
+            "reached": true
+        }
+    ],
+    "tabOrder": [
+        {
+            "item": "Button_QMLTYPE_6 'collapseAll' Collapse all",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 'expandAll' Expand all",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Model'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Orientation'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Segmentation'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "QQuickTextInput '' 150",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "QQuickTextInput '' 300",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "QQuickTextInput '' 300",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Plan segmentation",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Master Mold'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Generate Master Mold",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Show all",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Isolate",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41_QML_54 'masterPiece:wm-piece-1:piece-1' Working Mold 1 Master Case",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Isolate",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41_QML_54 'masterPiece:wm-piece-2:piece-1' Working Mold 2 Master Case",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Export Master tooling…",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Reset Master Mold",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Mold'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "QQuickTextInput '' 10",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "Slider_QMLTYPE_45 ''",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "Slider_QMLTYPE_45 ''",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:front' front (y)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:back' back (y)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:left' left (x)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:right' right (x)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:top' top (z)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "Slider_QMLTYPE_45 'cutFaceSlider:top'",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "CraftCheckBox_QMLTYPE_41 'cutFaceCheck:bottom' bottom (z)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Generate mold",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Import analysis (Python)'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Run analysis",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Engineering reports'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "Button_QMLTYPE_6 '' Analyze part (Python)",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "QQuickRectangle 'sectionHeader:Selection'",
+            "visualFocus": false,
+            "visualFocusProperty": false
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Open STL…",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Open &project…",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Save project",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Select",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Measure",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' Eraser",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Fit view",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Reset view",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 '' &Generate mold",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        },
+        {
+            "item": "ToolButton_QMLTYPE_10 'masterMoldButton' Master",
+            "visualFocus": true,
+            "visualFocusProperty": true
+        }
+    ],
+    "tabStops": 45,
+    "unreached": [
+    ]
+}
